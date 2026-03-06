@@ -1,0 +1,27 @@
+---
+description: Consultar arquitectura al editar archivos del sistema ETBB
+globs: php/**/*.php, js/**/*.js, ajax/**/*.php, crud/**/*.php, xmlhttp/**/*.php
+alwaysApply: false
+---
+
+# Arquitectura ETBB - Guía obligatoria al editar
+
+El sistema ETBB usa **UserSpice** (PHP) y **Tabulator** (JS). Las páginas en `php/` cargan JS de `js/pages/` y `js/tables/`, que realizan llamadas a `ajax/`, `xmlhttp/` y `crud/`. Romper una cadena de enlaces afecta múltiples funcionalidades.
+
+## Antes de cada edición
+
+1. **Lee** `docs/ARQUITECTURA_ENLACES.md` — contiene el mapeo completo de dependencias.
+2. **Busca** el archivo que vas a modificar en las tablas del documento (Origen, Destino, Llamado desde).
+3. **Verifica** qué otros archivos dependen del que cambias — un endpoint puede ser usado por 5+ páginas.
+
+## Reglas al modificar
+
+- **Endpoints ajax/xmlhttp/crud:** Si cambias URL, parámetros o el nombre de `control`: actualiza TODOS los archivos que lo llaman (documentados en ARQUITECTURA_ENLACES.md).
+- **Parámetro `control`** en `ajax/ficha_legajo.php`: Los valores `t_cuat`, `t_acre`, `tablaFinales`, `tablaDelete` están acoplados al JS. No renombrar sin actualizar ambos lados.
+- **Tag `<aca>`:** Varios xmlhttp devuelven HTML con contenido tras `<aca>`. El JS hace `substring(sample.indexOf('<aca>'))`. No eliminar este patrón sin actualizar el JS correspondiente.
+- **Rutas:** La mayoría usa `../ajax/`, `../crud/`, `../xmlhttp/` (contexto: página en `php/`). `photo_prof.js` tiene ruta hardcodeada `/etbb/` — considerar hacerla dinámica si se cambia el directorio del proyecto.
+- **Endpoints compartidos:** `crud/update_cuatrimestre.php`, `xmlhttp/xmlhttp_anio.php`, `xmlhttp/xmlhttp_inscripcion_materia.php` son usados por varias páginas. Cualquier cambio puede romper múltiples módulos.
+
+## Después de añadir enlaces nuevos
+
+Actualiza `docs/ARQUITECTURA_ENLACES.md` con la nueva dependencia en la sección correspondiente (PHP, Ajax, XMLHTTP o CRUD).

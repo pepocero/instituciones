@@ -1,0 +1,1 @@
+Change logo in /danzadhec/usersc/templates/sbadmin/assets/functions/themenav.php

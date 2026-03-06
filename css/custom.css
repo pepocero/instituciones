@@ -1,0 +1,141 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap');
+
+* {
+    font-size: 12px;
+    line-height: 1.428;
+ } 
+
+ .bg-gradient-primary {
+  /*background-color: #48494d;*/
+  background: rgb(24,20,101);
+background: linear-gradient(90deg, rgba(24,20,101,1) 0%, rgba(9,22,119,1) 53%, rgba(15,91,107,1) 100%);
+}
+
+.nav-link {
+  color: #fff !important;
+}
+
+
+.sidebar .sidebar-brand {
+    height: 6.375rem;
+    
+}
+
+/*Tabulator Horizontally center header and footer  , .tabulator-print-footer  */
+.tabulator-print-header {
+    text-align:center;
+}
+
+#btnGetData {
+    margin-top: 1.9em;
+}
+
+#subir {
+    margin-left: 5.2rem;
+}
+
+
+
+.center {
+    margin: auto;
+    padding-top: 1rem;
+  }
+
+.navbar .navbar-expand-sm {
+    background-color: #133cdf !important;    
+}
+
+.titulo2 {
+  font-family: 'Black Han Sans', sans-serif;
+  font-size: 4vh;
+  color: #14156a;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.titulo3 {
+  font-family: 'Black Han Sans', sans-serif;
+  font-size: 2vh;
+  color: #14156a;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+
+/* ESTO CENTRA EL LABEL QUE VA DEBAJO DEL TITULO */
+.swal2-container.swal2-center > .swal2-popup {
+  text-align: center;
+}
+
+/* ESTO ES PARA ESTABLECER EL ALTO DE LAS TABLAS*/
+.altoTabla {
+  height: 40rem;
+}
+
+/* ESTO OCULTA LAS FLECHAS EN LOS INPUTS DE NUMEROS */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/*ESTO OCULTA LOS CHECKBOX DEL SWEETALERT2*/
+div:where(.swal2-container) .swal2-radio input, div:where(.swal2-container) .swal2-checkbox input {
+  display: none;
+}
+
+
+
+/* ESTO OCULTA EL CHECKBOX QUE SALE EN LOS INPUTS VERGAAAAAA 
+.swal2-label {
+  display: none;
+}
+*/
+
+.swal2-container {
+  z-index: 10000 !important;
+}
+
+/* Cambiar el fondo del contenedor */
+.gdpr-container {
+    background-color: #d12828;  /* Cambia el color de fondo */
+    padding: 20px;              /* Ajusta el espacio */
+    border-radius: 8px;         /* Bordes redondeados */
+    text-align: center;
+}
+
+/* Estilos para los botones del GDPR */
+.gdpr-text {    
+    color: white;               /* Color del texto */
+    font-size: 16px;           /* Tamaño del texto */
+    margin-bottom: 10px;         /* Espacio entre los botones */
+    border: none;               /* Sin borde */
+    padding: 10px 20px;         /* Tamaño del botón */
+    border-radius: 5px;         /* Botones redondeados */
+}
+
+/*BOTON DE ACEPTAR*/
+.gdprAccept {    
+  /*color: white;                Color del texto */
+  width: 200px;
+  margin-right: 20px;
+}
+
+/* Estilo para el mensaje del GDPR */
+.gdprMoreInfo {
+  margin-left: 2px;
+  width: 200px;
+}
+
+/* MARGEN PARA EL TOP DE LA PAGINA... */
+.sticky-top {
+  margin-bottom: 2em;
+}

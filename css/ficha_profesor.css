@@ -1,0 +1,154 @@
+/**
+ * Estilos modernos para Ficha Profesor
+ * Solo aspecto visual - no modifica lógica
+ */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.ficha-profesor-page {
+  --fp-primary: #1e3a5f;
+  --fp-accent: #3b82f6;
+  --fp-success: #059669;
+  --fp-muted: #64748b;
+  --fp-bg: #f8fafc;
+  --fp-card: #ffffff;
+  --fp-radius: 12px;
+  --fp-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  --fp-shadow-lg: 0 10px 40px -10px rgba(0,0,0,0.12);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Título principal */
+.ficha-profesor-page .legajo-titulo {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: var(--fp-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, var(--fp-primary) 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Tarjetas de sección con header moderno */
+.ficha-profesor-page .section-card {
+  background: var(--fp-card);
+  border-radius: var(--fp-radius);
+  box-shadow: var(--fp-shadow);
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 1.5rem;
+}
+
+.ficha-profesor-page .section-header {
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+
+.ficha-profesor-page .section-header.materias { background: linear-gradient(135deg, #1e3a5f 0%, #2d4a7c 100%); color: #fff; }
+.ficha-profesor-page .section-header.alumnos { background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%); color: #fff; }
+.ficha-profesor-page .section-header.cuatrimestres { background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%); color: #fff; }
+.ficha-profesor-page .section-header.asignar { background: linear-gradient(135deg, #047857 0%, #059669 100%); color: #fff; }
+
+.ficha-profesor-page .section-body {
+  padding: 1.25rem;
+}
+
+/* Info / Alerta */
+.ficha-profesor-page #alerta {
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  border: 1px solid #fecaca;
+  border-radius: var(--fp-radius);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--fp-shadow);
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.ficha-profesor-page #alerta li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #7f1d1d;
+  line-height: 1.5;
+}
+
+.ficha-profesor-page #alerta li:last-child { margin-bottom: 0; }
+
+.ficha-profesor-page #alerta li::before {
+  content: "ℹ";
+  position: absolute;
+  left: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #dc2626;
+}
+
+/* Formulario Asignar materias */
+.ficha-profesor-page .asignar-materias-card {
+  background: var(--fp-card);
+  border-radius: var(--fp-radius);
+  box-shadow: var(--fp-shadow);
+  border: 1px solid #e2e8f0;
+  padding: 1.5rem;
+}
+
+.ficha-profesor-page .asignar-materias-card label {
+  display: block;
+  font-weight: 500;
+  color: var(--fp-primary);
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+.ficha-profesor-page .asignar-materias-card .form-select {
+  border-radius: 8px;
+  border-color: #cbd5e1;
+  font-size: 0.9375rem;
+  padding: 0.5rem 1rem;
+}
+
+.ficha-profesor-page .asignar-materias-card .form-select:focus {
+  border-color: var(--fp-accent);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.ficha-profesor-page #botonEnviarAsignar {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ficha-profesor-page #botonEnviarAsignar:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
+}
+
+/* Tablas Tabulator - contenedor */
+.ficha-profesor-page .section-body .tabulator,
+.ficha-profesor-page .section-body [id^="tabu"],
+.ficha-profesor-page .section-body #table-alumnos,
+.ficha-profesor-page .section-body #tabla_cuatrimestres {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Botón Editar (profile card) */
+.ficha-profesor-page .buton_edit {
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.ficha-profesor-page .buton_edit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(104, 175, 255, 0.4);
+}
+
+/* Espaciado general */
+.ficha-profesor-page .py-spacer { height: 2rem; }
+.ficha-profesor-page .py-spacer-lg { height: 2.5rem; }

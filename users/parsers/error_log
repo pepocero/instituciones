@@ -1,0 +1,4 @@
+[22-Apr-2021 21:09:49 Europe/Madrid] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/etlxslp9n8jg/public_html/danzadhec/users/parsers/downloader.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/parsers/downloader.php on line 66

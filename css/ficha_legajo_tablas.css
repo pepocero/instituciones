@@ -1,0 +1,75 @@
+/* Contenedor full-width para tablas Tabulator en ficha_legajo */
+.ficha-legajo-tabla-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #dee2e6;
+  background: #fff;
+}
+
+/* Estética profesional para tablas dentro de ficha_legajo */
+.ficha-legajo-tabla-wrap .tabulator {
+  font-size: 0.8rem;
+  border: none;
+  background: #fff;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-header {
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+  color: #495057;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-header .tabulator-col {
+  background: transparent;
+  border-right: 1px solid #dee2e6;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-header .tabulator-col .tabulator-col-content {
+  padding: 10px 8px;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-tableholder .tabulator-table {
+  background: #fff;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-row {
+  border-bottom: 1px solid #eee;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-row.tabulator-row-even {
+  background: #fafbfc;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-row:hover {
+  background: #f0f4ff !important;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-cell {
+  border-right: 1px solid #eee;
+  padding: 8px 10px;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-col.tabulator-col-resizable .tabulator-col-resize-handle {
+  background: #0066cc;
+  width: 4px;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-col.tabulator-col-resizable:hover .tabulator-col-resize-handle {
+  background: #0052a3;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-footer {
+  background: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.75rem;
+}
+
+.ficha-legajo-tabla-wrap .tabulator .tabulator-placeholder {
+  color: #6c757d;
+}

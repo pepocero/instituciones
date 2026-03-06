@@ -1,0 +1,69 @@
+[08-Apr-2021 17:12:49 Europe/Madrid] PHP Notice:  Undefined offset: 27 in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_nav.php on line 130
+[08-Apr-2021 17:12:49 Europe/Madrid] PHP Notice:  Undefined offset: 27 in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_nav.php on line 130
+[08-Apr-2021 17:13:07 Europe/Madrid] PHP Notice:  Undefined offset: 27 in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_nav.php on line 130
+[08-Apr-2021 17:13:41 Europe/Madrid] PHP Notice:  Undefined offset: 27 in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_nav.php on line 130
+[06-Jun-2021 04:03:47 Europe/Madrid] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_tools_check_updates.php:130
+Stack trace:
+#0 /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php(227): include()
+#1 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/views/_admin_tools_check_updates.php on line 130
+[07-Nov-2021 23:01:39 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:01:39 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:02 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:02 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:22 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:22 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:49 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:49 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:56 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:02:56 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:01 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:01 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:16 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:16 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:19 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:19 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:47 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:47 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:51 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:51 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:53 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:03:53 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:04:07 Europe/Madrid] PHP Warning:  require_once(/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php): Failed to open stream: No such file or directory in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209
+[07-Nov-2021 23:04:07 Europe/Madrid] PHP Fatal error:  Uncaught Error: Failed opening required '/home/etlxslp9n8jg/public_html/danzadhec/users/includes/system_messages_header.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php:209
+Stack trace:
+#0 {main}
+  thrown in /home/etlxslp9n8jg/public_html/danzadhec/users/admin.php on line 209

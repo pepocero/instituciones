@@ -1,0 +1,11 @@
+<script src="lib/moment.js"></script>
+<script src="lib/jquery.js"></script>
+<script src="lib/bootstrap/bootstrap.js"></script>
+<script src="lib/fullcalendar/fullcalendar.js"></script>
+<script src="lib/fullcalendar/lang-all.js"></script>
+<script src="lib/spectrum/spectrum.js"></script>
+<script src="lib/flatpickr/flatpickr.js"></script>
+<script src="js/custom.js"></script>
+<script src="js/jquery.calendar.js"></script>
+<script src="js/g.map.js"></script>  
+<script src="//maps.googleapis.com/maps/api/js" defer></script>

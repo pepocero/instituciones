@@ -1,0 +1,11 @@
+
+users/logs/*.log.php
+usersc/includes/totp_key.php
+images/profiles/
+
+# Backups SQL con posibles credenciales
+sql/bk_localhost/
+sql/bk_online/
+
+# Stripe vendor README (contiene clave de prueba)
+**/stripe-php/README.md
